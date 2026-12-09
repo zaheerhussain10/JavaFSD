@@ -1,0 +1,17 @@
+
+Revise and Practice
+
+REST API basics
+REST Http Methods
+Annotations
+
+Spring Data JPA Basics
+Spring Data JPA steps to create Entity and Repository
+
+
+Assignment:
+
+Create SpringBoot and Spring Data JPA project using MySQL 
+Use Layered Architecture
+Create RestController for REST APIs GET,POST ,PUT , DELETE methods
+
